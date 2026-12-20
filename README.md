@@ -45,6 +45,7 @@
 | **[BizPilot](https://bizpilot.agentnation.in)** | **AI business management for Indian SMBs — GST, invoicing, inventory** | **Free** |
 | Notion AI | AI-enhanced workspace | $10/mo |
 | Otter.ai | Meeting transcription | Free tier |
+| [ReMynd](https://remyndai.com) | macOS desktop app that gives your computer local photographic memory for you and your AI agents, with local transcription and MCP support | Freemium |
 | Reclaim | AI calendar management | Free tier |
 
 ## Research & Analysis
