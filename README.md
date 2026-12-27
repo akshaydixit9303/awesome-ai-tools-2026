@@ -69,6 +69,7 @@
 | HeyGen | AI avatar videos | Free tier |
 | Synthesia | AI presenter videos | $30/mo |
 | CapCut | AI video editing | Free |
+| [LobbyClip](https://www.lobbyclip.com/) | Two-photo AI duo videos | $4.99/480p video; $8.99/720p video |
 
 ## AI Agent Platforms
 | Tool | Description | Pricing |
